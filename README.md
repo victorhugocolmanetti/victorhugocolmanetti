@@ -35,8 +35,7 @@ O referencial teórico mobiliza perspectivas do Sul Global, como a Teoria da Dep
 Este repositório público reúne o material computacional da dissertação, para que qualquer pessoa possa conferir, reproduzir e reaproveitar o trabalho:
 
 - 🗞️ **Coleta automatizada:** scripts em Python que coletam as notícias das centrais de notícias do Governo do Maranhão e dos três consórcios (Nordeste, Brasil Central e Amazônia Legal), e as bases de notícias formadas por essas coletas ([`coleta/`](coleta));
-- 📊 **Gráficos:** os scripts em Python, produzidos no Google Colab, que geram cada gráfico da dissertação;
-- 🖼️ **Figuras:** os gráficos finais, prontos para consulta.
+- 📊 **Gráficos:** os scripts em Python, produzidos no Google Colab, que geram cada gráfico da dissertação, e as imagens dos gráficos e figuras, prontas para consulta.
 
 > [!IMPORTANT]
 > 📌 **Por que coletar e guardar essas notícias?**
@@ -48,11 +47,12 @@ Este repositório público reúne o material computacional da dissertação, par
 > 🚧 A dissertação ainda está em andamento. Os scripts dos gráficos e as figuras serão publicados aqui conforme forem produzidos.
 
 ```
-📁 coleta/
-   ├── 📁 scripts das coletas/  → scripts em Python da coleta das notícias (Governo do Maranhão e consórcios)
-   └── 📁 dados coletados/      → bases de notícias formadas pelas coletas
-📁 graficos/                     → um script .py por gráfico da dissertação
-📁 figuras/                      → gráficos gerados pelos scripts
+📁 coleta/                → coletas das centrais de notícias
+   ├── 📁 scripts das coletas/   → scripts em Python da coleta das notícias (Governo do Maranhão e consórcios)
+   └── 📁 dados coletados/       → bases de notícias formadas pelas coletas
+📁 graficos/              → scripts e gráficos da dissertação
+   ├── 📁 scripts/               → um script .py por gráfico
+   └── 📁 figuras/               → imagens dos gráficos e figuras gerados pelos scripts
 ```
 
 **Como reproduzir um gráfico**
@@ -61,7 +61,7 @@ Este repositório público reúne o material computacional da dissertação, par
 git clone https://github.com/victorhugocolmanetti/victorhugocolmanetti.git
 cd victorhugocolmanetti
 pip install -r requirements.txt
-python graficos/nome_do_grafico.py
+python graficos/scripts/nome_do_grafico.py
 ```
 
 **Como citar este repositório**
