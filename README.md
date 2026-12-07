@@ -5,8 +5,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/FAPESP-25%2F05982--3-0B5394?style=for-the-badge" />
 </p>
 
@@ -14,16 +12,13 @@
 
 ### 🧑‍🎓 Sobre mim
 
-```python
-victor = {
-    "nome": "Victor Hugo de Oliveira",
-    "formação": "Mestrando em Relações Internacionais",
-    "programa": "PPG em RI San Tiago Dantas (Unesp, Unicamp, PUC-SP)",
-    "bolsa": "FAPESP — Mestrado (processo 25/05982-3)",
-    "interesses": ["paradiplomacia", "atores subnacionais", "consórcios públicos", "análise de dados"],
-    "stack": ["Python", "coleta automatizada de notícias", "visualização de dados"],
-}
-```
+| | |
+|---|---|
+| 🎓 **Formação** | Mestrando em Relações Internacionais |
+| 🏛️ **Programa** | PPG em Relações Internacionais San Tiago Dantas (Unesp, Unicamp, PUC-SP) |
+| 💰 **Bolsa** | FAPESP — Mestrado (processo 25/05982-3) |
+| 🌎 **Interesses** | Paradiplomacia · Atores subnacionais · Consórcios públicos |
+| 🐍 **Ferramentas** | Python · Coleta automatizada de notícias · Visualização de dados |
 
 ### 🔬 Pesquisa
 
@@ -31,20 +26,24 @@ victor = {
 
 A dissertação investiga como o Maranhão, um estado com recursos financeiros e técnicos limitados, atua internacionalmente por meio de três consórcios públicos interestaduais: o **Consórcio Nordeste (CNE)**, o **Consórcio Brasil Central (BrC)** e o **Consórcio Interestadual da Amazônia Legal (CAL)**. A hipótese é que os consórcios funcionam como plataforma de inserção internacional, permitindo estratégias compartilhadas, divisão de custos e a construção de uma identidade comum entre governos subnacionais.
 
-Metodologicamente, é um estudo de caso que combina pesquisa bibliográfica e documental, entrevistas e a **coleta automatizada de notícias** dos consórcios e do governo estadual com Python, indexadas no Recoll para análise qualitativa.
+Metodologicamente, a pesquisa é um **estudo de caso** (Stake, 1995) que combina pesquisa bibliográfica e documental, entrevistas e a **coleta automatizada de notícias** com Python, indexadas no Recoll. O material é examinado por meio da **análise de conteúdo qualitativa** (Schreier, 2012).
 
 🔗 [Página da bolsa na Biblioteca Virtual da FAPESP](https://bv.fapesp.br/pt/bolsas/231258/a-pratica-das-relacoes-internacionais-por-atores-subnacionais-um-estudo-da-atuacao-do-maranhao-no-co/)
 
 ### 📊 Sobre este repositório
 
-Este repositório público reúne os **scripts em Python usados para gerar os gráficos da dissertação**, para que qualquer pessoa possa conferir, reproduzir e reaproveitar as visualizações.
+Este repositório público reúne o material computacional da dissertação, para que qualquer pessoa possa conferir, reproduzir e reaproveitar o trabalho:
 
-> 🚧 A dissertação ainda está em andamento. Os scripts serão publicados aqui conforme os gráficos forem produzidos.
+- 🗞️ **Coleta automatizada:** scripts em Python que coletam as notícias das centrais de notícias do Governo do Maranhão e dos três consórcios (Nordeste, Brasil Central e Amazônia Legal);
+- 📊 **Gráficos:** os scripts em Python que geram cada gráfico da dissertação;
+- 🖼️ **Figuras:** os gráficos finais, prontos para consulta.
+
+> 🚧 A dissertação ainda está em andamento. Os códigos e gráficos serão publicados aqui conforme forem produzidos.
 
 ```
-📁 graficos/     → um script .py (ou notebook) por gráfico
-📁 dados/        → dados tratados usados nos gráficos (quando puderem ser compartilhados)
-📁 figuras/      → imagens geradas pelos scripts
+📁 coleta/       → scripts de coleta das notícias (Governo do Maranhão e consórcios)
+📁 graficos/     → um script .py por gráfico da dissertação
+📁 figuras/      → gráficos gerados pelos scripts
 ```
 
 **Como reproduzir um gráfico**
@@ -72,7 +71,6 @@ Os scripts estão sob a licença [MIT](LICENSE).
 ### 📫 Contato
 
 <p align="left">
-  <a href="mailto:victor-hugo.oliveira@unesp.br"><img src="https://img.shields.io/badge/E--mail-333333?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/huggolliveira" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://discord.gg/torugo3115" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="mailto:victor-hugo.oliveira@unesp.br"><img src="https://img.shields.io/badge/victor--hugo.oliveira@unesp.br-333333?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://instagram.com/huggolliveira" target="_blank"><img src="https://img.shields.io/badge/@huggolliveira-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
