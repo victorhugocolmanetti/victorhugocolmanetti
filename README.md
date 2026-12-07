@@ -24,12 +24,9 @@
 
 **A prática das Relações Internacionais por atores subnacionais: um estudo da atuação do Maranhão nos consórcios Amazônia Legal, Brasil Central e Nordeste**
 
-A dissertação estuda a participação do Maranhão, estado com recursos financeiros e capacidades técnicas limitados, no **Consórcio Nordeste (CNE)**, no **Consórcio Brasil Central (BrC)** e no **Consórcio Amazônia Legal (CAL)**. O Maranhão é o único estado do país que integra simultaneamente três consórcios públicos interestaduais regionais.
+A dissertação analisa a atuação internacional do Maranhão, estado de recursos financeiros e capacidades técnicas limitados, a partir de sua participação simultânea em três consórcios públicos interestaduais regionais: o Consórcio Nordeste (CNE), o Consórcio Brasil Central (BrC) e o Consórcio Amazônia Legal (CAL). A pesquisa indaga se esses arranjos constituem instrumentos que ampliam a capacidade de ação de um ente assimétrico como o Maranhão e quais são os alcances e os limites desse papel. Sustenta-se a hipótese de que os consórcios, ao viabilizarem a cooperação entre entes subnacionais, contribuem para superar limitações de recursos e de capacidades técnicas e promovem a atuação internacional por meio de estratégias compartilhadas e da repartição de custos, sustentadas por interesses comuns e pela percepção, entre os membros, de sua posição subordinada na federação.
 
-- ❓ **Pergunta:** os consórcios públicos interestaduais regionais são instrumentos que ampliam a capacidade de ação de um ente assimétrico como o Maranhão? Quais são os alcances e os limites desse papel?
-- 💡 **Hipótese:** ao permitir a cooperação entre entes subnacionais, os consórcios ajudam a superar limitações de recursos e de capacidades técnicas e promovem a atuação internacional por meio de estratégias compartilhadas e da repartição de custos. Essa cooperação se sustenta em interesses comuns e na percepção, entre os membros, de sua posição subordinada na federação.
-- 🧭 **Referencial teórico:** teorias do Sul (Dependência, Autonomia, a geografia de Milton Santos e a Perspectiva Decolonial) e a categoria de **Unidade Subestatal de Dupla Periferia** (Juste), que situa o Maranhão na periferia da federação e do sistema internacional.
-- 🔎 **Método:** estudo de caso instrumental (Stake, 2000), com revisão bibliográfica e documental e entrevistas semiestruturadas realizadas em Buenos Aires, Jujuy e São Luís, trianguladas entre si. O material passa por **análise de conteúdo qualitativa** (Schreier, 2014) no MAXQDA. As notícias oficiais do governo do Maranhão e dos consórcios foram coletadas com Python e indexadas no Recoll, na infraestrutura do LabRI/UNESP.
+O referencial teórico mobiliza perspectivas do Sul Global, como a Teoria da Dependência, a Teoria da Autonomia, a geografia de Milton Santos e a Perspectiva Decolonial, além da categoria de Unidade Subestatal de Dupla Periferia (Juste, 2017; 2018), que situa o Maranhão simultaneamente na periferia da federação brasileira e na do sistema internacional. Metodologicamente, trata-se de um estudo de caso instrumental (Stake, 2000), que combina revisão bibliográfica e documental e entrevistas semiestruturadas realizadas em Buenos Aires, Jujuy e São Luís, submetidas à análise de conteúdo qualitativa (Schreier, 2014). O acervo documental reúne notícias oficiais do governo do Maranhão e dos consórcios, coletadas de forma automatizada em Python e indexadas no Recoll.
 
 🔗 [Página da bolsa na Biblioteca Virtual da FAPESP](https://bv.fapesp.br/pt/bolsas/231258/a-pratica-das-relacoes-internacionais-por-atores-subnacionais-um-estudo-da-atuacao-do-maranhao-no-co/)
 
@@ -65,13 +62,6 @@ Se você usar os códigos ou os gráficos deste repositório, cite:
 > COLMANETTI, Victor Hugo de Oliveira. **Códigos de coleta de notícias e gráficos da pesquisa sobre a atuação do Maranhão nos consórcios Amazônia Legal, Brasil Central e Nordeste**. GitHub, 2027. Disponível em: https://github.com/victorhugocolmanetti/victorhugocolmanetti. Acesso em: [dia mês ano].
 
 Os scripts estão sob a licença [MIT](LICENSE).
-
-### 📈 GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=victorhugocolmanetti&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorhugocolmanetti&size_weight=0.5&count_weight=0.5&layout=compact&theme=tokyonight" height="165" />
-</p>
 
 ### 📫 Contato
 
