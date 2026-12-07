@@ -18,7 +18,7 @@
 | 🏛️ **Programa** | Programa de Pós-Graduação em Relações Internacionais San Tiago Dantas (Unesp, Unicamp, PUC-SP) |
 | 💰 **Bolsa** | FAPESP — Mestrado (processo 25/05982-3) |
 | 🌎 **Interesses** | Paradiplomacia · Atores subnacionais · Consórcios públicos interestaduais |
-| 🐍 **Ferramentas** | Python · Coleta automatizada de notícias · Visualização de dados |
+| 🛠️ **Ferramentas** | Python · Coleta automatizada de notícias · Visualização de dados |
 
 ### 🔬 Pesquisa
 
@@ -34,16 +34,25 @@ O referencial teórico mobiliza perspectivas do Sul Global, como a Teoria da Dep
 
 Este repositório público reúne o material computacional da dissertação, para que qualquer pessoa possa conferir, reproduzir e reaproveitar o trabalho:
 
-- 🗞️ **Coleta automatizada:** scripts em Python que coletam as notícias das centrais de notícias do Governo do Maranhão e dos três consórcios (Nordeste, Brasil Central e Amazônia Legal);
+- 🗞️ **Coleta automatizada:** scripts em Python que coletam as notícias das centrais de notícias do Governo do Maranhão e dos três consórcios (Nordeste, Brasil Central e Amazônia Legal), e as bases de notícias formadas por essas coletas ([`coleta/`](coleta));
 - 📊 **Gráficos:** os scripts em Python, produzidos no Google Colab, que geram cada gráfico da dissertação;
 - 🖼️ **Figuras:** os gráficos finais, prontos para consulta.
 
-> 🚧 A dissertação ainda está em andamento. Os códigos e gráficos serão publicados aqui conforme forem produzidos.
+> [!IMPORTANT]
+> 📌 **Por que coletar e guardar essas notícias?**
+>
+> As centrais de notícias oficiais não são arquivos permanentes. Em abril de 2026, a Central de Notícias do Governo do Maranhão mudou de formato e de hospedagem, o que alterou os endereços e a forma de acesso às notícias já publicadas. Além disso, o art. 73, VI, "b", da Lei nº 9.504/1997 (Lei das Eleições) proíbe a publicidade institucional nos três meses que antecedem as eleições, e a jurisprudência do TSE considera ilícita até a simples permanência, em sites oficiais, de conteúdos publicados antes desse período. Por isso, os portais de governos estaduais costumam retirar suas notícias do ar em anos eleitorais.
+>
+> A coleta automatizada, portanto, vai além da sistematização das informações: ela forma o acervo documental da pesquisa, que preserva os documentos e facilita sua busca e recuperação por palavras-chave e expressões ao longo da análise.
+
+> 🚧 A dissertação ainda está em andamento. Os scripts dos gráficos e as figuras serão publicados aqui conforme forem produzidos.
 
 ```
-📁 coleta/       → scripts de coleta das notícias (Governo do Maranhão e consórcios)
-📁 graficos/     → um script .py por gráfico da dissertação
-📁 figuras/      → gráficos gerados pelos scripts
+📁 coleta/
+   ├── 📁 scripts das coletas/  → scripts em Python da coleta das notícias (Governo do Maranhão e consórcios)
+   └── 📁 dados coletados/      → bases de notícias formadas pelas coletas
+📁 graficos/                     → um script .py por gráfico da dissertação
+📁 figuras/                      → gráficos gerados pelos scripts
 ```
 
 **Como reproduzir um gráfico**
@@ -70,5 +79,5 @@ Os scripts estão sob a licença [MIT](LICENSE).
   <a href="https://instagram.com/huggolliveira" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/victor-hugo-colmanetti-639469340/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="http://lattes.cnpq.br/1467805452193397" target="_blank"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Lattes-1B5E20?style=for-the-badge" /></a>
-  <a href="https://orcid.org/0009-0003-3215-838X" target="_blank"><img src="https://img.shields.io/badge/ORCID-0009--0003--3215--838X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+  <a href="https://orcid.org/0009-0003-3215-838X" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
 </p>
