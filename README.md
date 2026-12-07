@@ -76,8 +76,8 @@ Os scripts estão sob a licença [MIT](LICENSE).
 ### 📫 Contato
 
 <p align="left">
-  <a href="mailto:victor-hugo.oliveira@unesp.br"><img src="https://img.shields.io/badge/victor--hugo.oliveira@unesp.br-333333?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/huggolliveira" target="_blank"><img src="https://img.shields.io/badge/@huggolliveira-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:victor-hugo.oliveira@unesp.br"><img src="https://img.shields.io/badge/E--mail-333333?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://instagram.com/huggolliveira" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/victor-hugo-colmanetti-639469340/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="http://lattes.cnpq.br/1467805452193397" target="_blank"><img src="https://img.shields.io/badge/Curr%C3%ADculo_Lattes-1B5E20?style=for-the-badge" /></a>
   <a href="https://orcid.org/0009-0003-3215-838X" target="_blank"><img src="https://img.shields.io/badge/ORCID-0009--0003--3215--838X-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
