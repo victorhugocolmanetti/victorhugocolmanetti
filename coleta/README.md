@@ -49,11 +49,13 @@ Sobre o acervo coletado, aplicou-se o [Recoll](https://www.recoll.org/), softwar
 
 ## 📊 Dados coletados
 
-| Arquivo | Fonte |
-|---|---|
-| `noticias_maranhao_2022_2026.xlsx` | Central de Notícias do Governo do Maranhão (2022 a 2026) |
-| `noticias_CAL.xlsx` | Notícias do Consórcio Amazônia Legal |
-| `noticias_BrC.xlsx` | Notícias do Consórcio Brasil Central |
-| `noticias_CNE.xlsx` | Notícias do Consórcio Nordeste |
+| Arquivo | Fonte | Download |
+|---|---|---|
+| `noticias_maranhao_2022_2026.xlsx` | Central de Notícias do Governo do Maranhão (2022 a 2026) | [⬇️ Baixar](https://github.com/victorhugocolmanetti/victorhugocolmanetti/raw/main/coleta/dados%20coletados/noticias_maranhao_2022_2026.xlsx) |
+| `noticias_CAL.xlsx` | Notícias do Consórcio Amazônia Legal | [⬇️ Baixar](https://github.com/victorhugocolmanetti/victorhugocolmanetti/raw/main/coleta/dados%20coletados/noticias_CAL.xlsx) |
+| `noticias_BrC.xlsx` | Notícias do Consórcio Brasil Central | [⬇️ Baixar](https://github.com/victorhugocolmanetti/victorhugocolmanetti/raw/main/coleta/dados%20coletados/noticias_BrC.xlsx) |
+| `noticias_CNE.xlsx` | Notícias do Consórcio Nordeste | [⬇️ Baixar](https://github.com/victorhugocolmanetti/victorhugocolmanetti/raw/main/coleta/dados%20coletados/noticias_CNE.xlsx) |
+
+Para baixar, clique em **⬇️ Baixar** na tabela acima. Também é possível abrir a pasta [`dados coletados`](dados%20coletados), clicar no arquivo e usar o botão de download (ícone ⬇️, "Download raw file") no canto superior direito. Os arquivos estão no formato Excel (.xlsx).
 
 As notícias são conteúdo público, publicado pelos próprios governos e consórcios em seus portais oficiais. O link original de cada notícia está registrado nas planilhas.
