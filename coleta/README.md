@@ -28,13 +28,15 @@ coleta/
 
 ## 🐍 Scripts das coletas
 
-| Script | Fonte | O que faz |
-|---|---|---|
-| `coleta_maranhao_v1_portal_antigo.py` | Central de Notícias do Governo do Maranhão (portal antigo, até abril de 2026) | Percorre as páginas de listagem do portal e coleta título, data, horário, categorias, link e parágrafos de cada notícia |
-| `coleta_maranhao_v2_portal_novo.py` | Central de Notícias do Governo do Maranhão (portal novo, desde abril de 2026) | Lê a API pública do portal novo e acrescenta à base apenas as notícias que ainda não estão nela |
-| `coleta_consorcio_amazonia_legal.py` | Notícias do Consórcio Amazônia Legal | Carrega as páginas com Selenium (o site monta a listagem dinamicamente) e coleta título, datas de publicação e de modificação, link e parágrafos |
-| `coleta_consorcio_brasil_central.py` | Notícias do Consórcio Brasil Central | Coleta título, data, horário, link e parágrafos de cada notícia |
-| `coleta_consorcio_nordeste.py` | Notícias do Consórcio Nordeste | Coleta título, data, link e parágrafos de cada notícia |
+| Script | Fonte | O que faz | Download |
+|---|---|---|---|
+| `coleta_maranhao_v1_portal_antigo.py` | Central de Notícias do Governo do Maranhão (portal antigo, até abril de 2026) | Percorre as páginas de listagem do portal e coleta título, data, horário, categorias, link e parágrafos de cada notícia | [⬇️ Baixar](https://github.com/victorhugocolmanetti/victorhugocolmanetti/raw/main/coleta/scripts%20das%20coletas/coleta_maranhao_v1_portal_antigo.py) |
+| `coleta_maranhao_v2_portal_novo.py` | Central de Notícias do Governo do Maranhão (portal novo, desde abril de 2026) | Lê a API pública do portal novo e acrescenta à base apenas as notícias que ainda não estão nela | [⬇️ Baixar](https://github.com/victorhugocolmanetti/victorhugocolmanetti/raw/main/coleta/scripts%20das%20coletas/coleta_maranhao_v2_portal_novo.py) |
+| `coleta_consorcio_amazonia_legal.py` | Notícias do Consórcio Amazônia Legal | Carrega as páginas com Selenium (o site monta a listagem dinamicamente) e coleta título, datas de publicação e de modificação, link e parágrafos | [⬇️ Baixar](https://github.com/victorhugocolmanetti/victorhugocolmanetti/raw/main/coleta/scripts%20das%20coletas/coleta_consorcio_amazonia_legal.py) |
+| `coleta_consorcio_brasil_central.py` | Notícias do Consórcio Brasil Central | Coleta título, data, horário, link e parágrafos de cada notícia | [⬇️ Baixar](https://github.com/victorhugocolmanetti/victorhugocolmanetti/raw/main/coleta/scripts%20das%20coletas/coleta_consorcio_brasil_central.py) |
+| `coleta_consorcio_nordeste.py` | Notícias do Consórcio Nordeste | Coleta título, data, link e parágrafos de cada notícia | [⬇️ Baixar](https://github.com/victorhugocolmanetti/victorhugocolmanetti/raw/main/coleta/scripts%20das%20coletas/coleta_consorcio_nordeste.py) |
+
+O botão **⬇️ Baixar** abre o código do script como texto puro no navegador; para salvá-lo, use Ctrl+S (ou Cmd+S no Mac) e mantenha a extensão `.py`.
 
 **Como as duas versões do Maranhão se somam.** A versão 1 formou a base com as notícias do portal antigo. Quando a Central de Notícias mudou de formato e de hospedagem, em abril de 2026, a versão 2 passou a cobrir o portal novo: ela lê a base já formada e acrescenta somente as notícias ausentes, comparando o endereço e o título de cada uma, sem repetir o que a versão 1 coletou.
 
