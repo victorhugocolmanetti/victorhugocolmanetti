@@ -16,7 +16,7 @@
 |---|---|
 | 🎓 **Formação** | Mestrando em Relações Internacionais |
 | 🏛️ **Programa** | Programa de Pós-Graduação em Relações Internacionais San Tiago Dantas (Unesp, Unicamp, PUC-SP) |
-| 💰 **Bolsa** | FAPESP — Mestrado (processo 25/05982-3) |
+| 💰 **Financiamento** | FAPESP — Mestrado (processo 25/05982-3) |
 | 🌎 **Interesses** | Paradiplomacia · Atores subnacionais · Consórcios públicos interestaduais |
 | 🛠️ **Ferramentas** | Python · Coleta automatizada de notícias · Visualização de dados |
 
