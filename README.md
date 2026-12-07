@@ -22,7 +22,7 @@
 
 ### 🔬 Pesquisa
 
-**A prática das Relações Internacionais por atores subnacionais: um estudo da atuação do Maranhão nos consórcios Amazônia Legal, Brasil Central e Nordeste**
+**A prática das relações internacionais por atores subnacionais: um estudo da atuação do Maranhão no Consórcio Amazônia Legal, Consórcio Brasil Central e Consórcio Nordeste**
 
 A dissertação analisa a atuação internacional do Maranhão, estado de recursos financeiros e capacidades técnicas limitados, a partir de sua participação simultânea em três consórcios públicos interestaduais regionais: o Consórcio Nordeste (CNE), o Consórcio Brasil Central (BrC) e o Consórcio Amazônia Legal (CAL). A pesquisa indaga se esses arranjos constituem instrumentos que ampliam a capacidade de ação de um ente assimétrico como o Maranhão e quais são os alcances e os limites desse papel. Sustenta-se a hipótese de que os consórcios, ao viabilizarem a cooperação entre entes subnacionais, contribuem para superar limitações de recursos e de capacidades técnicas e promovem a atuação internacional por meio de estratégias compartilhadas e da repartição de custos, sustentadas por interesses comuns e pela percepção, entre os membros, de sua posição subordinada na federação.
 
@@ -59,7 +59,7 @@ python graficos/nome_do_grafico.py
 
 Se você usar os códigos ou os gráficos deste repositório, cite:
 
-> COLMANETTI, Victor Hugo de Oliveira. **Códigos de coleta de notícias e gráficos da pesquisa sobre a atuação do Maranhão nos consórcios Amazônia Legal, Brasil Central e Nordeste**. GitHub, 2027. Disponível em: https://github.com/victorhugocolmanetti/victorhugocolmanetti. Acesso em: [dia mês ano].
+> COLMANETTI, Victor Hugo de Oliveira. **Códigos de coleta de notícias e gráficos da pesquisa sobre a atuação do Maranhão no Consórcio Amazônia Legal, Consórcio Brasil Central e Consórcio Nordeste**. GitHub, 2027. Disponível em: https://github.com/victorhugocolmanetti/victorhugocolmanetti. Acesso em: [dia mês ano].
 
 Os scripts estão sob a licença [MIT](LICENSE).
 
