@@ -49,8 +49,8 @@ Este repositório público reúne o material computacional da dissertação, par
 **Como reproduzir um gráfico**
 
 ```bash
-git clone https://github.com/victorhugooliveira22/victorhugooliveira22.git
-cd victorhugooliveira22
+git clone https://github.com/victorhugocolmanetti/victorhugocolmanetti.git
+cd victorhugocolmanetti
 pip install -r requirements.txt
 python graficos/nome_do_grafico.py
 ```
@@ -59,15 +59,15 @@ python graficos/nome_do_grafico.py
 
 Se você usar os códigos ou os gráficos deste repositório, cite:
 
-> COLMANETTI, Victor Hugo de Oliveira. **Códigos de coleta de notícias e gráficos da pesquisa sobre a atuação do Maranhão nos consórcios Amazônia Legal, Brasil Central e Nordeste**. GitHub, 2027. Disponível em: https://github.com/victorhugooliveira22/victorhugooliveira22. Acesso em: [dia mês ano].
+> COLMANETTI, Victor Hugo de Oliveira. **Códigos de coleta de notícias e gráficos da pesquisa sobre a atuação do Maranhão nos consórcios Amazônia Legal, Brasil Central e Nordeste**. GitHub, 2027. Disponível em: https://github.com/victorhugocolmanetti/victorhugocolmanetti. Acesso em: [dia mês ano].
 
 Os scripts estão sob a licença [MIT](LICENSE).
 
 ### 📈 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=victorhugooliveira22&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorhugooliveira22&size_weight=0.5&count_weight=0.5&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=victorhugocolmanetti&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=victorhugocolmanetti&size_weight=0.5&count_weight=0.5&layout=compact&theme=tokyonight" height="165" />
 </p>
 
 ### 📫 Contato
