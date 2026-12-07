@@ -1,0 +1,59 @@
+# 🗞️ Coleta automatizada de notícias
+
+Esta pasta reúne os scripts em Python usados para coletar as notícias oficiais do **Governo do Maranhão** e dos três consórcios públicos interestaduais regionais de que o estado participa: o **Consórcio Amazônia Legal (CAL)**, o **Consórcio Brasil Central (BrC)** e o **Consórcio Nordeste (CNE)**. Também reúne as bases de notícias formadas por essas coletas, que compõem o acervo documental da dissertação.
+
+> [!IMPORTANT]
+> 📌 **Por que coletar e guardar essas notícias?**
+>
+> As centrais de notícias oficiais não são arquivos permanentes. Em abril de 2026, a Central de Notícias do Governo do Maranhão mudou de formato e de hospedagem, o que alterou os endereços e a forma de acesso às notícias já publicadas. Além disso, o art. 73, VI, "b", da Lei nº 9.504/1997 (Lei das Eleições) proíbe a publicidade institucional nos três meses que antecedem as eleições, e a jurisprudência do TSE considera ilícita até a simples permanência, em sites oficiais, de conteúdos publicados antes desse período. Por isso, os portais de governos estaduais costumam retirar suas notícias do ar em anos eleitorais.
+>
+> A coleta automatizada, portanto, vai além da sistematização das informações: ela forma o acervo documental da pesquisa, que preserva os documentos e facilita sua busca e recuperação por palavras-chave e expressões ao longo da análise.
+
+## 📁 Organização
+
+```
+coleta/
+├── scripts das coletas/
+│   ├── coleta_maranhao_v1_portal_antigo.py
+│   ├── coleta_maranhao_v2_portal_novo.py
+│   ├── coleta_consorcio_amazonia_legal.py
+│   ├── coleta_consorcio_brasil_central.py
+│   └── coleta_consorcio_nordeste.py
+└── dados coletados/
+    ├── noticias_maranhao_2022_2026.xlsx
+    ├── noticias_CAL.xlsx
+    ├── noticias_BrC.xlsx
+    └── noticias_CNE.xlsx
+```
+
+## 🐍 Scripts das coletas
+
+| Script | Fonte | O que faz |
+|---|---|---|
+| `coleta_maranhao_v1_portal_antigo.py` | Central de Notícias do Governo do Maranhão (portal antigo, até abril de 2026) | Percorre as páginas de listagem do portal e coleta título, data, horário, categorias, link e parágrafos de cada notícia |
+| `coleta_maranhao_v2_portal_novo.py` | Central de Notícias do Governo do Maranhão (portal novo, desde abril de 2026) | Lê a API pública do portal novo e acrescenta à base apenas as notícias que ainda não estão nela |
+| `coleta_consorcio_amazonia_legal.py` | Notícias do Consórcio Amazônia Legal | Carrega as páginas com Selenium (o site monta a listagem dinamicamente) e coleta título, datas de publicação e de modificação, link e parágrafos |
+| `coleta_consorcio_brasil_central.py` | Notícias do Consórcio Brasil Central | Coleta título, data, horário, link e parágrafos de cada notícia |
+| `coleta_consorcio_nordeste.py` | Notícias do Consórcio Nordeste | Coleta título, data, link e parágrafos de cada notícia |
+
+**Como as duas versões do Maranhão se somam.** A versão 1 formou a base com as notícias do portal antigo. Quando a Central de Notícias mudou de formato e de hospedagem, em abril de 2026, a versão 2 passou a cobrir o portal novo: ela lê a base já formada e acrescenta somente as notícias ausentes, comparando o endereço e o título de cada uma, sem repetir o que a versão 1 coletou.
+
+**Ambiente de execução.** As coletas foram executadas na infraestrutura computacional do Hub Acadêmico Virtual do Laboratório de Relações Internacionais da Unesp (LabRI/UNESP). Os scripts da versão 1 do Maranhão e dos três consórcios usam o pacote interno `templates` do laboratório, responsável pela gravação no banco de dados, pela paginação e pelos metadados de cada fonte, que não está incluído neste repositório. O script da versão 2 do Maranhão é independente e roda em qualquer computador:
+
+```bash
+pip install requests pandas beautifulsoup4 openpyxl
+python coleta_maranhao_v2_portal_novo.py noticias_maranhao_2022_2026.xlsx
+```
+
+Sobre o acervo coletado, aplicou-se o [Recoll](https://www.recoll.org/), software livre de busca em texto integral (*full-text search*), que indexa os documentos e permite recuperá-los por palavras-chave e expressões ao longo da análise.
+
+## 📊 Dados coletados
+
+| Arquivo | Fonte |
+|---|---|
+| `noticias_maranhao_2022_2026.xlsx` | Central de Notícias do Governo do Maranhão (2022 a 2026) |
+| `noticias_CAL.xlsx` | Notícias do Consórcio Amazônia Legal |
+| `noticias_BrC.xlsx` | Notícias do Consórcio Brasil Central |
+| `noticias_CNE.xlsx` | Notícias do Consórcio Nordeste |
+
+As notícias são conteúdo público, publicado pelos próprios governos e consórcios em seus portais oficiais. O link original de cada notícia está registrado nas planilhas.
