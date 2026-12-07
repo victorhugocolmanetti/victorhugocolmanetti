@@ -55,9 +55,11 @@ pip install -r requirements.txt
 python graficos/nome_do_grafico.py
 ```
 
-**Como citar**
+**Como citar este repositório**
 
-> OLIVEIRA, Victor Hugo de. *A prática das Relações Internacionais por atores subnacionais: um estudo da atuação do Maranhão nos consórcios Amazônia Legal, Brasil Central e Nordeste*. Dissertação (Mestrado em Relações Internacionais) — Programa de Pós-Graduação em Relações Internacionais San Tiago Dantas (Unesp, Unicamp, PUC-SP), São Paulo, [ano]. *(referência completa após a defesa)*
+Se você usar os códigos ou os gráficos deste repositório, cite:
+
+> COLMANETTI, Victor Hugo de Oliveira. **Códigos de coleta de notícias e gráficos da pesquisa sobre a atuação do Maranhão nos consórcios Amazônia Legal, Brasil Central e Nordeste**. GitHub, 2027. Disponível em: https://github.com/victorhugooliveira22/victorhugooliveira22. Acesso em: [dia mês ano].
 
 Os scripts estão sob a licença [MIT](LICENSE).
 
