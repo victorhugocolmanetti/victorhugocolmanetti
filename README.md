@@ -55,6 +55,10 @@ Este repositório público reúne o material computacional da dissertação, par
    └── 📁 figuras/               → imagens dos gráficos e figuras gerados pelos scripts
 ```
 
+**Base de dados da dissertação**
+
+📚 A base com os dados sistematizados pela dissertação e utilizados na construção dos gráficos e figuras será disponibilizada no Repositório Institucional da Unesp, em acesso aberto: *[link em breve]*.
+
 **Como reproduzir um gráfico**
 
 ```bash
