@@ -40,7 +40,7 @@ O botão **⬇️ Baixar** abre o código do script como texto puro no navegador
 
 **Como as duas versões do Maranhão se somam.** A versão 1 formou a base com as notícias do portal antigo. Quando a Central de Notícias mudou de formato e de hospedagem, em abril de 2026, a versão 2 passou a cobrir o portal novo: ela lê a base já formada e acrescenta somente as notícias ausentes, comparando o endereço e o título de cada uma, sem repetir o que a versão 1 coletou.
 
-**Ambiente de execução.** As coletas foram executadas na infraestrutura computacional do Hub Acadêmico Virtual do Laboratório de Relações Internacionais da Unesp (LabRI/UNESP). Os scripts da versão 1 do Maranhão e dos três consórcios usam o pacote interno `templates` do laboratório, responsável pela gravação no banco de dados, pela paginação e pelos metadados de cada fonte, que não está incluído neste repositório. O script da versão 2 do Maranhão é independente e roda em qualquer computador:
+**Ambiente de execução.** As coletas foram desenvolvidas e executadas no VS Code, na infraestrutura computacional do Hub Acadêmico Virtual do Laboratório de Relações Internacionais da Unesp (LabRI/UNESP). Os scripts da versão 1 do Maranhão e dos três consórcios usam o pacote interno `templates` do laboratório, responsável pela gravação no banco de dados, pela paginação e pelos metadados de cada fonte, que não está incluído neste repositório. O script da versão 2 do Maranhão é independente e roda em qualquer computador:
 
 ```bash
 pip install requests pandas beautifulsoup4 openpyxl
