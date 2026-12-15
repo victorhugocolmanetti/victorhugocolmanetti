@@ -34,7 +34,7 @@ O referencial teórico mobiliza perspectivas do Sul Global, como a Teoria da Dep
 
 Este repositório público reúne o material computacional da dissertação, para que qualquer pessoa possa conferir, reproduzir e reaproveitar o trabalho:
 
-- 🗞️ **Coleta automatizada:** scripts em Python, desenvolvidos e executados no VS Code do Hub Acadêmico Virtual do LabRI/UNESP, que coletam as notícias das centrais de notícias do Governo do Maranhão e dos três consórcios (Nordeste, Brasil Central e Amazônia Legal), e as bases de notícias formadas por essas coletas ([`coleta/`](coleta));
+- 🗞️ **Coleta automatizada:** scripts em Python, desenvolvidos e executados no VS Code do Hub Acadêmico Virtual do LabRI/UNESP, que coletam as notícias das centrais de notícias do Governo do Maranhão e dos três consórcios (Nordeste, Brasil Central e Amazônia Legal) e as edições do Diário Oficial do Estado do Maranhão, além das bases de notícias formadas por essas coletas ([`coleta/`](coleta));
 - 📊 **Gráficos:** os scripts em Python, desenvolvidos e executados na plataforma Google Colaboratory (Google Colab), que geram cada gráfico da dissertação, e as imagens dos gráficos e figuras, prontas para consulta.
 
 > [!IMPORTANT]
@@ -48,7 +48,7 @@ Este repositório público reúne o material computacional da dissertação, par
 
 ```
 📁 coleta/                → coletas das centrais de notícias
-   ├── 📁 scripts das coletas/   → scripts em Python da coleta das notícias (Governo do Maranhão e consórcios)
+   ├── 📁 scripts das coletas/   → scripts em Python da coleta das notícias (Governo do Maranhão e consórcios) e do Diário Oficial
    └── 📁 dados coletados/       → bases de notícias formadas pelas coletas
 📁 graficos/              → scripts e gráficos da dissertação
    ├── 📁 scripts/               → um script .py por gráfico
