@@ -47,8 +47,9 @@ Este repositório público reúne o material computacional da dissertação, par
 > 🚧 A dissertação ainda está em andamento. Os scripts dos gráficos e as figuras serão publicados aqui conforme forem produzidos.
 
 ```
-📁 coleta/                → coletas das centrais de notícias
-   ├── 📁 scripts das coletas/   → scripts em Python da coleta das notícias (Governo do Maranhão e consórcios) e do Diário Oficial
+📁 coleta/                → coletas das centrais de notícias e do Diário Oficial
+   ├── 📁 scripts das coletas/   → scripts em Python da coleta das notícias (Governo do Maranhão e consórcios)
+   ├── 📁 diario oficial acoes internacionais/ → coleta, raspagem e filtragem de ações internacionais no Diário Oficial do Maranhão
    └── 📁 dados coletados/       → bases de notícias formadas pelas coletas
 📁 graficos/              → scripts e gráficos da dissertação
    ├── 📁 scripts/               → um script .py por gráfico
